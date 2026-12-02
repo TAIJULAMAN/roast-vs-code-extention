@@ -2,7 +2,7 @@
 
 <!-- Hero Banner & Header Logo -->
 <a href="https://github.com/TAIJULAMAN/roast-vs-code-extention">
-  <img src="./roast.png" alt="VS Roast Logo" width="140" />
+  <img src="./roast-logo.png" alt="VS Roast Logo" width="140" />
 </a>
 
 <br />
@@ -286,6 +286,7 @@ roast-vs-code-extention/
 ├── LICENSE.txt                         # MIT License
 ├── package.json                        # Extension manifest, rules, commands & scripts
 ├── README.md                           # Comprehensive documentation
+├── roast-logo.png                      # Transparent README logo
 ├── roast.png                           # VS Roast extension icon
 └── tsconfig.json                       # TypeScript configuration
 ```
